@@ -11,7 +11,8 @@
         "name": "Pack 1",
         "desc": "26 Stickers",
         "icon": "audio_pack_1-preview.webp",
-        "stickers": "audio_pack_1-preview.webp"
+        "stickers": "audio_pack_1.zip",
+        "animated": "TRUE"
       }
     ]
   },
