@@ -13,6 +13,14 @@
         "icon": "audio_pack_1-preview.webp",
         "stickers": "audio_pack_1.zip",
         "animated": "TRUE"
+      },
+      {
+        "_id": 2,
+        "name": "Pack 2",
+        "desc": "6 Stickers",
+        "icon": "audio_pack_2-preview.webp",
+        "stickers": "audio_pack_2.zip",
+        "animated": "TRUE"
       }
     ]
   },
